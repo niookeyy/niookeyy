@@ -67,7 +67,7 @@ A web-based café point-of-sale system built as a full monorepo — handling eve
 `Next.js` `NestJS` `TypeScript` `Supabase` `PostgreSQL`
 </details>
 
-<details>
+<!-- <details>
 <summary><h4>🗡️ <a href="https://github.com/niookeyy/REPO_LINK_HERE">ELARION</a> — Dark-fantasy 2D browser game</h4></summary>
 <br>
 
@@ -90,7 +90,7 @@ Short description of what this project does and who it's for.
 - Result or impact (e.g. "reduced load time by X%", "used by X users")
 
 `Tech` `Stack` `Tags`
-</details>
+</details> -->
 
 ---
 
@@ -105,16 +105,10 @@ Short description of what this project does and who it's for.
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=niookeyy&layout=compact&theme=tokyonight&hide_border=true" height="165">
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=niookeyy&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+</p> -->
 
-<!--
-Snake animation (requires one-time GitHub Actions setup — see notes below the README):
-<p align="center">
-  <img src="https://raw.githubusercontent.com/niookeyy/niookeyy/output/github-contribution-grid-snake-dark.svg" />
-</p>
--->
 
 ---
 
